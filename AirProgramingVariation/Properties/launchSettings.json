@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AirProgramingVariation (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AirProgramingVariation (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

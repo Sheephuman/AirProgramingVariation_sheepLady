@@ -1,0 +1,34 @@
+﻿using AirProgramingVariation.@abstract;
+using AirProgramingVariation.Assets;
+using AirProgramingVariation.Interface;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AirProgramingVariation.Inplements
+{
+    internal class SheepOfficer : ISLadyOfficer
+    {
+        public Excrement EatingGrass(Grass dericiousGrass)
+        {
+            ///MessageBox.Show("草を食べました");
+            return new Excrement();　//排泄
+        }
+
+        public Behavior Walking()
+        {
+            Behavior behavior = CrateBehavior();
+
+            return behavior;
+        }
+
+        protected virtual Behavior CrateBehavior()
+        {
+            return new Behavior();
+
+
+        }
+    }
+}
