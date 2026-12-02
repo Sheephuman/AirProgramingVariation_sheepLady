@@ -5,9 +5,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AirProgramingVariation.Caractors
+namespace AirProgramingVariation.Characters
 {
-    public class Sheep 
+    public class Sheep
     {
       
     }

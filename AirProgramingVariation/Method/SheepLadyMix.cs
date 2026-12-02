@@ -1,5 +1,5 @@
 ﻿using AirProgramingVariation.@abstract;
-using AirProgramingVariation.Caractors;
+using AirProgramingVariation.Characters;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,7 +10,7 @@ namespace AirProgramingVariation.Method
 {
     public static class SheepLadyMix
     {
-        public static SheepLady ToSheepLadyMixer(this Sheep sorceSheep)
+        public static SheepLady ToSheepLadyMixer(this Sheep sourceSheep)
         {
            
 
@@ -19,10 +19,14 @@ namespace AirProgramingVariation.Method
 
            var ResultLady =  factory.CreateInstance();
 
-            ResultLady.materialSheep = ResultLady;
-
+            ResultLady.materialSheep = sourceSheep;
+            ///SheepLadyの実体化およびLadyとSheepの結合
+            ///どう思いますか？
+            ///
             return ResultLady;
         }
+
+        ////肝心のDIはどうした？( 一一;)
 
     }
 }

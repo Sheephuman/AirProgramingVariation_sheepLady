@@ -7,11 +7,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AirProgramingVariation.Inplements
+namespace AirProgramingVariation.Implements
 {
     internal class SheepOfficer : ISLadyOfficer
     {
-        public Excrement EatingGrass(Grass dericiousGrass)
+
+        
+
+        public Excrement EatingGrass(Grass deliciousGrass)
         {
             ///MessageBox.Show("草を食べました");
             return new Excrement();　//排泄

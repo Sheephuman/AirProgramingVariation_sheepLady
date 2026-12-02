@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace AirProgramingVariation.Interface
 {
-    internal interface IBehior
+    public interface IBehavior
     {
         public Behavior Walking();
     }

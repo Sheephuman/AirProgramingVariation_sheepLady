@@ -1,4 +1,4 @@
-﻿using AirProgramingVariation.Caractors;
+﻿using AirProgramingVariation.Characters;
 
 namespace AirProgramingVariation.@abstract
 {

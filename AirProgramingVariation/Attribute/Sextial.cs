@@ -6,10 +6,10 @@ using System.Threading.Tasks;
 
 namespace AirProgramingVariation.Attribute
 {
-    public class Sextial
+    public class Gender
     {
-        public string femaile { get; set; } = nameof(femaile);
-        public string mail { get; set; } = nameof(mail); // 　←これは使わない
+        public string female { get; set; } = nameof(female);
+        public string mail { get; set; } = nameof(mail); // やむを得ず使用
     }
 
 }

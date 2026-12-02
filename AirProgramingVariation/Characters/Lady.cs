@@ -7,11 +7,8 @@ using System.Threading.Tasks;
 
 namespace AirProgramingVariation.Caractors
 {
-    public  class SheepLady :Sheep
+    internal class Lady
     {
-        public string sheeplady = nameof(sheeplady);
-
-       public Sheep? materialSheep { get; set; } = null;
-        public Sextial? sextial { get; set; } = null;
+        internal string sex { get; set; } = new Gender().female;
     }
 }

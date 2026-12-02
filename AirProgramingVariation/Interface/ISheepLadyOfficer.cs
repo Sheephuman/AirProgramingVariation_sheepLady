@@ -8,11 +8,10 @@ using System.Threading.Tasks;
 
 namespace AirProgramingVariation.@Interface
 {
-    public interface ISLadyOfficer :
+    public interface ISLadyOfficer : IBehavior
     {
-        public Excrement EatingGrass(Grass dericiousGrass);
-        public Behavior Walking(); ///戻り値かVoidか問題　objectを返すのは面白いかも
-
+        public Excrement EatingGrass(Grass deliciousGrass);
+      
       
     }
 }

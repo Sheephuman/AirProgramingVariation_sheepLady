@@ -1,5 +1,6 @@
 using AirProgramingVariation.@abstract;
-using AirProgramingVariation.Caractors;
+using AirProgramingVariation.Characters;
+using AirProgramingVariation.Interface;
 using AirProgramingVariation.Method;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
@@ -41,6 +42,31 @@ namespace AirProgramingVariation
 
             _sheepLady = newLady;
         }
+
+
+
+
+        /// <summary>
+        /// 呼び出し側
+        /// ///Dependency Injection 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+
+         readonly IInjectionSperm? _injectionSperm;
+
+        private void SpermEjaculationButton_Click(object sender, RoutedEventArgs e)
+        {
+            
+
+            var ひつじ人間 = new Character();
+
+            var callEjaculate = new CallEjaculation(_injectionSperm!);
+            callEjaculate.Ejaculate(ひつじ人間);
+        }
+
+
+
 
     }
 }
